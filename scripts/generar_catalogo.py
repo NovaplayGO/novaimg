@@ -499,8 +499,8 @@ def generar_html(canales):
 
     <footer>
         <div class="footer-text">
-            © 2026 NOVAPLAY TV<br>
-            © 2010 - 2026 - MSGT. TODOS LOS DERECHOS RESERVADOS<br>
+            © 2027 NOVAPLAY TV<br>
+            © 2010 - 2027 - MSGT. TODOS LOS DERECHOS RESERVADOS<br>
             <span style="font-size: 11px; opacity: 0.5;">Sincronización automática: {fecha}</span>
         </div>
     </footer>
